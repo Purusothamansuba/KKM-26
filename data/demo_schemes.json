@@ -1,0 +1,1786 @@
+[
+  {
+    "id": "DEMO-01",
+    "name": "Rural Public Building Solarisation",
+    "government_level": "Union Government",
+    "agency": "Illustrative Energy Department",
+    "summary": "Rooftop solar and renewable electricity for rural government public buildings",
+    "tags": [
+      "solar",
+      "solarise",
+      "solarize",
+      "rooftop",
+      "renewable",
+      "electricity",
+      "government buildings",
+      "energy",
+      "சூரிய"
+    ],
+    "work_types": [
+      "Rooftop solar installation",
+      "Solar inverter installation"
+    ],
+    "prohibited": [
+      "Land purchase",
+      "Private household installation"
+    ],
+    "beneficiaries": [
+      "Government / Panchayat"
+    ],
+    "locations": [
+      "Rural Village Panchayat"
+    ],
+    "ceiling": 1000000,
+    "share_percent": 70,
+    "timeline": "4–6 months (sample)",
+    "convergence": [
+      "DEMO-02"
+    ],
+    "documents": [
+      "Building ownership record",
+      "Energy survey",
+      "Cost estimate"
+    ],
+    "survey": [
+      "Building inventory",
+      "Roof area (m²)",
+      "Monthly electricity consumption (kWh)",
+      "Existing solar capacity (kW)",
+      "Estimated cost (INR)"
+    ],
+    "portal": "Demo only — no live application portal",
+    "guideline_title": "Illustrative DEMO-01 Guidelines",
+    "source_url": "",
+    "source_type": "demo",
+    "effective_date": "2026-01-01",
+    "clauses": [
+      {
+        "id": "2.1",
+        "text": "Eligible work: Rooftop solar installation, Solar inverter installation."
+      },
+      {
+        "id": "2.2",
+        "text": "Demo projects must be in a rural Village Panchayat."
+      },
+      {
+        "id": "2.3",
+        "text": "Eligible beneficiaries / asset owners: Government / Panchayat."
+      },
+      {
+        "id": "3.1",
+        "text": "Permissible components are limited to: Rooftop solar installation, Solar inverter installation."
+      },
+      {
+        "id": "3.2",
+        "text": "Prohibited expenditure: Land purchase, Private household installation."
+      },
+      {
+        "id": "4.1",
+        "text": "Maximum scheme contribution per project: INR 1,000,000."
+      },
+      {
+        "id": "4.2",
+        "text": "Scheme contribution must not exceed 70% of eligible project cost; other sources must cover the remaining cost without duplicate claims."
+      },
+      {
+        "id": "5.1",
+        "text": "A technical approval letter is required before application."
+      },
+      {
+        "id": "5.2.1",
+        "text": "Submit Building ownership record with the application."
+      },
+      {
+        "id": "5.2.2",
+        "text": "Submit Energy survey with the application."
+      },
+      {
+        "id": "5.2.3",
+        "text": "Submit Cost estimate with the application."
+      },
+      {
+        "id": "6.1",
+        "text": "Collect baseline information: Building inventory, Roof area (m²), Monthly electricity consumption (kWh), Existing solar capacity (kW), Estimated cost (INR)."
+      },
+      {
+        "id": "6.2",
+        "text": "Prepare concept note, conduct survey and prepare DPR; obtain approvals from Illustrative Energy Department; submit application and wait for sanction before work begins."
+      },
+      {
+        "id": "7.1",
+        "text": "Demo convergence is permitted only with these listed schemes for distinct expenditure: DEMO-02."
+      }
+    ],
+    "rules": [
+      {
+        "id": "work",
+        "label": "Proposed work/activity",
+        "field": "work",
+        "operator": "in",
+        "value": [
+          "Rooftop solar installation",
+          "Solar inverter installation"
+        ],
+        "clause": "2.1",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "location",
+        "label": "Project location",
+        "field": "location",
+        "operator": "in",
+        "value": [
+          "Rural Village Panchayat"
+        ],
+        "clause": "2.2",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "beneficiary",
+        "label": "Beneficiary / asset owner",
+        "field": "beneficiary",
+        "operator": "in",
+        "value": [
+          "Government / Panchayat"
+        ],
+        "clause": "2.3",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "components",
+        "label": "Does the proposal include any prohibited expenditure?",
+        "field": "components",
+        "operator": "none_of",
+        "value": [
+          "Land purchase",
+          "Private household installation"
+        ],
+        "clause": "3.2",
+        "category": "Compliance",
+        "kind": "multi",
+        "evidence": null
+      },
+      {
+        "id": "funding",
+        "label": "Requested amount from this scheme (INR)",
+        "field": "requested_funding",
+        "operator": "lte",
+        "value": 1000000,
+        "clause": "4.1",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "contribution",
+        "label": "Other verified project contribution (INR)",
+        "field": "other_contribution",
+        "operator": "nonnegative",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "cost",
+        "label": "Eligible project cost (INR)",
+        "field": "eligible_cost",
+        "operator": "positive",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "approval",
+        "label": "Technical approval obtained?",
+        "field": "technical_approval",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.1",
+        "category": "Approvals",
+        "kind": "boolean",
+        "evidence": "Technical approval letter"
+      },
+      {
+        "id": "doc1",
+        "label": "Available: Building ownership record",
+        "field": "document_1",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.1",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Building ownership record"
+      },
+      {
+        "id": "doc2",
+        "label": "Available: Energy survey",
+        "field": "document_2",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.2",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Energy survey"
+      },
+      {
+        "id": "doc3",
+        "label": "Available: Cost estimate",
+        "field": "document_3",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.3",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Cost estimate"
+      }
+    ],
+    "pathway": [
+      {
+        "stage": "Concept",
+        "action": "Define objective, site and eligible work.",
+        "document": "Concept note",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Survey",
+        "action": "Collect baseline information and verify existing assets.",
+        "document": "Baseline survey",
+        "format": "Spreadsheet / PDF",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.1"
+      },
+      {
+        "stage": "DPR",
+        "action": "Prepare technical design, schedule, and cost estimate.",
+        "document": "Detailed Project Report",
+        "format": "PDF + cost spreadsheet",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Approvals",
+        "action": "Obtain formal technical approval and evidence.",
+        "document": "Approval letter",
+        "format": "PDF",
+        "authority": "Illustrative Energy Department",
+        "clause": "5.1"
+      },
+      {
+        "stage": "Application",
+        "action": "Submit required documents using the prescribed application route.",
+        "document": "Application + Building ownership record, Energy survey, Cost estimate",
+        "format": "PDF",
+        "authority": "Illustrative Energy Department",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Funding",
+        "action": "Confirm sanction and distinct funding allocations before work.",
+        "document": "Funding sanction",
+        "format": "PDF",
+        "authority": "Illustrative Energy Department",
+        "clause": "4.2"
+      },
+      {
+        "stage": "Implementation",
+        "action": "Execute only approved activities and retain records.",
+        "document": "Work completion report",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "3.1"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-02",
+    "name": "Panchayat Green Infrastructure Fund",
+    "government_level": "State Government",
+    "agency": "Illustrative Rural Development Department",
+    "summary": "Energy efficient rural public buildings and complementary green infrastructure",
+    "tags": [
+      "solar",
+      "energy",
+      "government buildings",
+      "green",
+      "efficiency",
+      "lighting",
+      "public buildings"
+    ],
+    "work_types": [
+      "Energy-efficient lighting",
+      "Electrical safety upgrades",
+      "Rooftop solar installation"
+    ],
+    "prohibited": [
+      "Land purchase",
+      "Private commercial construction"
+    ],
+    "beneficiaries": [
+      "Government / Panchayat"
+    ],
+    "locations": [
+      "Rural Village Panchayat"
+    ],
+    "ceiling": 500000,
+    "share_percent": 50,
+    "timeline": "3–5 months (sample)",
+    "convergence": [
+      "DEMO-01"
+    ],
+    "documents": [
+      "Building inventory",
+      "Technical estimate"
+    ],
+    "survey": [
+      "Building inventory",
+      "Existing electrical condition",
+      "Energy demand",
+      "Estimated cost (INR)"
+    ],
+    "portal": "Demo only — no live application portal",
+    "guideline_title": "Illustrative DEMO-02 Guidelines",
+    "source_url": "",
+    "source_type": "demo",
+    "effective_date": "2026-01-01",
+    "clauses": [
+      {
+        "id": "2.1",
+        "text": "Eligible work: Energy-efficient lighting, Electrical safety upgrades, Rooftop solar installation."
+      },
+      {
+        "id": "2.2",
+        "text": "Demo projects must be in a rural Village Panchayat."
+      },
+      {
+        "id": "2.3",
+        "text": "Eligible beneficiaries / asset owners: Government / Panchayat."
+      },
+      {
+        "id": "3.1",
+        "text": "Permissible components are limited to: Energy-efficient lighting, Electrical safety upgrades, Rooftop solar installation."
+      },
+      {
+        "id": "3.2",
+        "text": "Prohibited expenditure: Land purchase, Private commercial construction."
+      },
+      {
+        "id": "4.1",
+        "text": "Maximum scheme contribution per project: INR 500,000."
+      },
+      {
+        "id": "4.2",
+        "text": "Scheme contribution must not exceed 50% of eligible project cost; other sources must cover the remaining cost without duplicate claims."
+      },
+      {
+        "id": "5.1",
+        "text": "A technical approval letter is required before application."
+      },
+      {
+        "id": "5.2.1",
+        "text": "Submit Building inventory with the application."
+      },
+      {
+        "id": "5.2.2",
+        "text": "Submit Technical estimate with the application."
+      },
+      {
+        "id": "6.1",
+        "text": "Collect baseline information: Building inventory, Existing electrical condition, Energy demand, Estimated cost (INR)."
+      },
+      {
+        "id": "6.2",
+        "text": "Prepare concept note, conduct survey and prepare DPR; obtain approvals from Illustrative Rural Development Department; submit application and wait for sanction before work begins."
+      },
+      {
+        "id": "7.1",
+        "text": "Demo convergence is permitted only with these listed schemes for distinct expenditure: DEMO-01."
+      }
+    ],
+    "rules": [
+      {
+        "id": "work",
+        "label": "Proposed work/activity",
+        "field": "work",
+        "operator": "in",
+        "value": [
+          "Energy-efficient lighting",
+          "Electrical safety upgrades",
+          "Rooftop solar installation"
+        ],
+        "clause": "2.1",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "location",
+        "label": "Project location",
+        "field": "location",
+        "operator": "in",
+        "value": [
+          "Rural Village Panchayat"
+        ],
+        "clause": "2.2",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "beneficiary",
+        "label": "Beneficiary / asset owner",
+        "field": "beneficiary",
+        "operator": "in",
+        "value": [
+          "Government / Panchayat"
+        ],
+        "clause": "2.3",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "components",
+        "label": "Does the proposal include any prohibited expenditure?",
+        "field": "components",
+        "operator": "none_of",
+        "value": [
+          "Land purchase",
+          "Private commercial construction"
+        ],
+        "clause": "3.2",
+        "category": "Compliance",
+        "kind": "multi",
+        "evidence": null
+      },
+      {
+        "id": "funding",
+        "label": "Requested amount from this scheme (INR)",
+        "field": "requested_funding",
+        "operator": "lte",
+        "value": 500000,
+        "clause": "4.1",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "contribution",
+        "label": "Other verified project contribution (INR)",
+        "field": "other_contribution",
+        "operator": "nonnegative",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "cost",
+        "label": "Eligible project cost (INR)",
+        "field": "eligible_cost",
+        "operator": "positive",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "approval",
+        "label": "Technical approval obtained?",
+        "field": "technical_approval",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.1",
+        "category": "Approvals",
+        "kind": "boolean",
+        "evidence": "Technical approval letter"
+      },
+      {
+        "id": "doc1",
+        "label": "Available: Building inventory",
+        "field": "document_1",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.1",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Building inventory"
+      },
+      {
+        "id": "doc2",
+        "label": "Available: Technical estimate",
+        "field": "document_2",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.2",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Technical estimate"
+      }
+    ],
+    "pathway": [
+      {
+        "stage": "Concept",
+        "action": "Define objective, site and eligible work.",
+        "document": "Concept note",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Survey",
+        "action": "Collect baseline information and verify existing assets.",
+        "document": "Baseline survey",
+        "format": "Spreadsheet / PDF",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.1"
+      },
+      {
+        "stage": "DPR",
+        "action": "Prepare technical design, schedule, and cost estimate.",
+        "document": "Detailed Project Report",
+        "format": "PDF + cost spreadsheet",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Approvals",
+        "action": "Obtain formal technical approval and evidence.",
+        "document": "Approval letter",
+        "format": "PDF",
+        "authority": "Illustrative Rural Development Department",
+        "clause": "5.1"
+      },
+      {
+        "stage": "Application",
+        "action": "Submit required documents using the prescribed application route.",
+        "document": "Application + Building inventory, Technical estimate",
+        "format": "PDF",
+        "authority": "Illustrative Rural Development Department",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Funding",
+        "action": "Confirm sanction and distinct funding allocations before work.",
+        "document": "Funding sanction",
+        "format": "PDF",
+        "authority": "Illustrative Rural Development Department",
+        "clause": "4.2"
+      },
+      {
+        "stage": "Implementation",
+        "action": "Execute only approved activities and retain records.",
+        "document": "Work completion report",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "3.1"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-03",
+    "name": "Rural Drinking Water Improvement Mission",
+    "government_level": "Mission",
+    "agency": "Illustrative Water Mission",
+    "summary": "Improve rural piped drinking water, tanks and village supply",
+    "tags": [
+      "water",
+      "drinking",
+      "tank",
+      "pipeline",
+      "supply",
+      "குடிநீர்"
+    ],
+    "work_types": [
+      "Water pipeline",
+      "Public water tank rehabilitation"
+    ],
+    "prohibited": [
+      "Industrial water supply",
+      "Land purchase"
+    ],
+    "beneficiaries": [
+      "Government / Panchayat",
+      "Village water committee"
+    ],
+    "locations": [
+      "Rural Village Panchayat"
+    ],
+    "ceiling": 1500000,
+    "share_percent": 80,
+    "timeline": "6–9 months (sample)",
+    "convergence": [
+      "DEMO-04"
+    ],
+    "documents": [
+      "Water quality report",
+      "Site ownership record",
+      "Cost estimate"
+    ],
+    "survey": [
+      "Household coverage",
+      "Water source",
+      "Water quality",
+      "Supply capacity",
+      "Estimated cost (INR)"
+    ],
+    "portal": "Demo only — no live application portal",
+    "guideline_title": "Illustrative DEMO-03 Guidelines",
+    "source_url": "",
+    "source_type": "demo",
+    "effective_date": "2026-01-01",
+    "clauses": [
+      {
+        "id": "2.1",
+        "text": "Eligible work: Water pipeline, Public water tank rehabilitation."
+      },
+      {
+        "id": "2.2",
+        "text": "Demo projects must be in a rural Village Panchayat."
+      },
+      {
+        "id": "2.3",
+        "text": "Eligible beneficiaries / asset owners: Government / Panchayat, Village water committee."
+      },
+      {
+        "id": "3.1",
+        "text": "Permissible components are limited to: Water pipeline, Public water tank rehabilitation."
+      },
+      {
+        "id": "3.2",
+        "text": "Prohibited expenditure: Industrial water supply, Land purchase."
+      },
+      {
+        "id": "4.1",
+        "text": "Maximum scheme contribution per project: INR 1,500,000."
+      },
+      {
+        "id": "4.2",
+        "text": "Scheme contribution must not exceed 80% of eligible project cost; other sources must cover the remaining cost without duplicate claims."
+      },
+      {
+        "id": "5.1",
+        "text": "A technical approval letter is required before application."
+      },
+      {
+        "id": "5.2.1",
+        "text": "Submit Water quality report with the application."
+      },
+      {
+        "id": "5.2.2",
+        "text": "Submit Site ownership record with the application."
+      },
+      {
+        "id": "5.2.3",
+        "text": "Submit Cost estimate with the application."
+      },
+      {
+        "id": "6.1",
+        "text": "Collect baseline information: Household coverage, Water source, Water quality, Supply capacity, Estimated cost (INR)."
+      },
+      {
+        "id": "6.2",
+        "text": "Prepare concept note, conduct survey and prepare DPR; obtain approvals from Illustrative Water Mission; submit application and wait for sanction before work begins."
+      },
+      {
+        "id": "7.1",
+        "text": "Demo convergence is permitted only with these listed schemes for distinct expenditure: DEMO-04."
+      }
+    ],
+    "rules": [
+      {
+        "id": "work",
+        "label": "Proposed work/activity",
+        "field": "work",
+        "operator": "in",
+        "value": [
+          "Water pipeline",
+          "Public water tank rehabilitation"
+        ],
+        "clause": "2.1",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "location",
+        "label": "Project location",
+        "field": "location",
+        "operator": "in",
+        "value": [
+          "Rural Village Panchayat"
+        ],
+        "clause": "2.2",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "beneficiary",
+        "label": "Beneficiary / asset owner",
+        "field": "beneficiary",
+        "operator": "in",
+        "value": [
+          "Government / Panchayat",
+          "Village water committee"
+        ],
+        "clause": "2.3",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "components",
+        "label": "Does the proposal include any prohibited expenditure?",
+        "field": "components",
+        "operator": "none_of",
+        "value": [
+          "Industrial water supply",
+          "Land purchase"
+        ],
+        "clause": "3.2",
+        "category": "Compliance",
+        "kind": "multi",
+        "evidence": null
+      },
+      {
+        "id": "funding",
+        "label": "Requested amount from this scheme (INR)",
+        "field": "requested_funding",
+        "operator": "lte",
+        "value": 1500000,
+        "clause": "4.1",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "contribution",
+        "label": "Other verified project contribution (INR)",
+        "field": "other_contribution",
+        "operator": "nonnegative",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "cost",
+        "label": "Eligible project cost (INR)",
+        "field": "eligible_cost",
+        "operator": "positive",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "approval",
+        "label": "Technical approval obtained?",
+        "field": "technical_approval",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.1",
+        "category": "Approvals",
+        "kind": "boolean",
+        "evidence": "Technical approval letter"
+      },
+      {
+        "id": "doc1",
+        "label": "Available: Water quality report",
+        "field": "document_1",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.1",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Water quality report"
+      },
+      {
+        "id": "doc2",
+        "label": "Available: Site ownership record",
+        "field": "document_2",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.2",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Site ownership record"
+      },
+      {
+        "id": "doc3",
+        "label": "Available: Cost estimate",
+        "field": "document_3",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.3",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Cost estimate"
+      }
+    ],
+    "pathway": [
+      {
+        "stage": "Concept",
+        "action": "Define objective, site and eligible work.",
+        "document": "Concept note",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Survey",
+        "action": "Collect baseline information and verify existing assets.",
+        "document": "Baseline survey",
+        "format": "Spreadsheet / PDF",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.1"
+      },
+      {
+        "stage": "DPR",
+        "action": "Prepare technical design, schedule, and cost estimate.",
+        "document": "Detailed Project Report",
+        "format": "PDF + cost spreadsheet",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Approvals",
+        "action": "Obtain formal technical approval and evidence.",
+        "document": "Approval letter",
+        "format": "PDF",
+        "authority": "Illustrative Water Mission",
+        "clause": "5.1"
+      },
+      {
+        "stage": "Application",
+        "action": "Submit required documents using the prescribed application route.",
+        "document": "Application + Water quality report, Site ownership record, Cost estimate",
+        "format": "PDF",
+        "authority": "Illustrative Water Mission",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Funding",
+        "action": "Confirm sanction and distinct funding allocations before work.",
+        "document": "Funding sanction",
+        "format": "PDF",
+        "authority": "Illustrative Water Mission",
+        "clause": "4.2"
+      },
+      {
+        "stage": "Implementation",
+        "action": "Execute only approved activities and retain records.",
+        "document": "Work completion report",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "3.1"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-04",
+    "name": "Village Water Conservation Grant",
+    "government_level": "Board",
+    "agency": "Illustrative Water Resources Board",
+    "summary": "Restore ponds, rainwater harvesting and recharge structures",
+    "tags": [
+      "pond",
+      "rainwater",
+      "water",
+      "conservation",
+      "recharge",
+      "tank",
+      "lake",
+      "குளம்"
+    ],
+    "work_types": [
+      "Pond restoration",
+      "Rainwater harvesting",
+      "Recharge structure"
+    ],
+    "prohibited": [
+      "Private commercial development",
+      "Land purchase"
+    ],
+    "beneficiaries": [
+      "Government / Panchayat"
+    ],
+    "locations": [
+      "Rural Village Panchayat"
+    ],
+    "ceiling": 800000,
+    "share_percent": 60,
+    "timeline": "4–7 months (sample)",
+    "convergence": [
+      "DEMO-03"
+    ],
+    "documents": [
+      "Site map",
+      "Survey report",
+      "Cost estimate"
+    ],
+    "survey": [
+      "Waterbody inventory",
+      "Catchment area",
+      "Storage capacity",
+      "Estimated cost (INR)"
+    ],
+    "portal": "Demo only — no live application portal",
+    "guideline_title": "Illustrative DEMO-04 Guidelines",
+    "source_url": "",
+    "source_type": "demo",
+    "effective_date": "2026-01-01",
+    "clauses": [
+      {
+        "id": "2.1",
+        "text": "Eligible work: Pond restoration, Rainwater harvesting, Recharge structure."
+      },
+      {
+        "id": "2.2",
+        "text": "Demo projects must be in a rural Village Panchayat."
+      },
+      {
+        "id": "2.3",
+        "text": "Eligible beneficiaries / asset owners: Government / Panchayat."
+      },
+      {
+        "id": "3.1",
+        "text": "Permissible components are limited to: Pond restoration, Rainwater harvesting, Recharge structure."
+      },
+      {
+        "id": "3.2",
+        "text": "Prohibited expenditure: Private commercial development, Land purchase."
+      },
+      {
+        "id": "4.1",
+        "text": "Maximum scheme contribution per project: INR 800,000."
+      },
+      {
+        "id": "4.2",
+        "text": "Scheme contribution must not exceed 60% of eligible project cost; other sources must cover the remaining cost without duplicate claims."
+      },
+      {
+        "id": "5.1",
+        "text": "A technical approval letter is required before application."
+      },
+      {
+        "id": "5.2.1",
+        "text": "Submit Site map with the application."
+      },
+      {
+        "id": "5.2.2",
+        "text": "Submit Survey report with the application."
+      },
+      {
+        "id": "5.2.3",
+        "text": "Submit Cost estimate with the application."
+      },
+      {
+        "id": "6.1",
+        "text": "Collect baseline information: Waterbody inventory, Catchment area, Storage capacity, Estimated cost (INR)."
+      },
+      {
+        "id": "6.2",
+        "text": "Prepare concept note, conduct survey and prepare DPR; obtain approvals from Illustrative Water Resources Board; submit application and wait for sanction before work begins."
+      },
+      {
+        "id": "7.1",
+        "text": "Demo convergence is permitted only with these listed schemes for distinct expenditure: DEMO-03."
+      }
+    ],
+    "rules": [
+      {
+        "id": "work",
+        "label": "Proposed work/activity",
+        "field": "work",
+        "operator": "in",
+        "value": [
+          "Pond restoration",
+          "Rainwater harvesting",
+          "Recharge structure"
+        ],
+        "clause": "2.1",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "location",
+        "label": "Project location",
+        "field": "location",
+        "operator": "in",
+        "value": [
+          "Rural Village Panchayat"
+        ],
+        "clause": "2.2",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "beneficiary",
+        "label": "Beneficiary / asset owner",
+        "field": "beneficiary",
+        "operator": "in",
+        "value": [
+          "Government / Panchayat"
+        ],
+        "clause": "2.3",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "components",
+        "label": "Does the proposal include any prohibited expenditure?",
+        "field": "components",
+        "operator": "none_of",
+        "value": [
+          "Private commercial development",
+          "Land purchase"
+        ],
+        "clause": "3.2",
+        "category": "Compliance",
+        "kind": "multi",
+        "evidence": null
+      },
+      {
+        "id": "funding",
+        "label": "Requested amount from this scheme (INR)",
+        "field": "requested_funding",
+        "operator": "lte",
+        "value": 800000,
+        "clause": "4.1",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "contribution",
+        "label": "Other verified project contribution (INR)",
+        "field": "other_contribution",
+        "operator": "nonnegative",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "cost",
+        "label": "Eligible project cost (INR)",
+        "field": "eligible_cost",
+        "operator": "positive",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "approval",
+        "label": "Technical approval obtained?",
+        "field": "technical_approval",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.1",
+        "category": "Approvals",
+        "kind": "boolean",
+        "evidence": "Technical approval letter"
+      },
+      {
+        "id": "doc1",
+        "label": "Available: Site map",
+        "field": "document_1",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.1",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Site map"
+      },
+      {
+        "id": "doc2",
+        "label": "Available: Survey report",
+        "field": "document_2",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.2",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Survey report"
+      },
+      {
+        "id": "doc3",
+        "label": "Available: Cost estimate",
+        "field": "document_3",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.3",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Cost estimate"
+      }
+    ],
+    "pathway": [
+      {
+        "stage": "Concept",
+        "action": "Define objective, site and eligible work.",
+        "document": "Concept note",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Survey",
+        "action": "Collect baseline information and verify existing assets.",
+        "document": "Baseline survey",
+        "format": "Spreadsheet / PDF",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.1"
+      },
+      {
+        "stage": "DPR",
+        "action": "Prepare technical design, schedule, and cost estimate.",
+        "document": "Detailed Project Report",
+        "format": "PDF + cost spreadsheet",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Approvals",
+        "action": "Obtain formal technical approval and evidence.",
+        "document": "Approval letter",
+        "format": "PDF",
+        "authority": "Illustrative Water Resources Board",
+        "clause": "5.1"
+      },
+      {
+        "stage": "Application",
+        "action": "Submit required documents using the prescribed application route.",
+        "document": "Application + Site map, Survey report, Cost estimate",
+        "format": "PDF",
+        "authority": "Illustrative Water Resources Board",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Funding",
+        "action": "Confirm sanction and distinct funding allocations before work.",
+        "document": "Funding sanction",
+        "format": "PDF",
+        "authority": "Illustrative Water Resources Board",
+        "clause": "4.2"
+      },
+      {
+        "stage": "Implementation",
+        "action": "Execute only approved activities and retain records.",
+        "document": "Work completion report",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "3.1"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-05",
+    "name": "Rural Connectivity Improvement",
+    "government_level": "Agency",
+    "agency": "Illustrative Rural Roads Agency",
+    "summary": "Upgrade village roads and related public access improvements",
+    "tags": [
+      "roads",
+      "road",
+      "connectivity",
+      "street",
+      "pavement",
+      "transport",
+      "சாலை"
+    ],
+    "work_types": [
+      "Village road repair",
+      "Pedestrian access"
+    ],
+    "prohibited": [
+      "Private driveway",
+      "Land purchase"
+    ],
+    "beneficiaries": [
+      "Government / Panchayat"
+    ],
+    "locations": [
+      "Rural Village Panchayat"
+    ],
+    "ceiling": 2000000,
+    "share_percent": 75,
+    "timeline": "6–12 months (sample)",
+    "convergence": [],
+    "documents": [
+      "Road condition survey",
+      "Cost estimate"
+    ],
+    "survey": [
+      "Road inventory",
+      "Length (km)",
+      "Surface condition",
+      "Estimated cost (INR)"
+    ],
+    "portal": "Demo only — no live application portal",
+    "guideline_title": "Illustrative DEMO-05 Guidelines",
+    "source_url": "",
+    "source_type": "demo",
+    "effective_date": "2026-01-01",
+    "clauses": [
+      {
+        "id": "2.1",
+        "text": "Eligible work: Village road repair, Pedestrian access."
+      },
+      {
+        "id": "2.2",
+        "text": "Demo projects must be in a rural Village Panchayat."
+      },
+      {
+        "id": "2.3",
+        "text": "Eligible beneficiaries / asset owners: Government / Panchayat."
+      },
+      {
+        "id": "3.1",
+        "text": "Permissible components are limited to: Village road repair, Pedestrian access."
+      },
+      {
+        "id": "3.2",
+        "text": "Prohibited expenditure: Private driveway, Land purchase."
+      },
+      {
+        "id": "4.1",
+        "text": "Maximum scheme contribution per project: INR 2,000,000."
+      },
+      {
+        "id": "4.2",
+        "text": "Scheme contribution must not exceed 75% of eligible project cost; other sources must cover the remaining cost without duplicate claims."
+      },
+      {
+        "id": "5.1",
+        "text": "A technical approval letter is required before application."
+      },
+      {
+        "id": "5.2.1",
+        "text": "Submit Road condition survey with the application."
+      },
+      {
+        "id": "5.2.2",
+        "text": "Submit Cost estimate with the application."
+      },
+      {
+        "id": "6.1",
+        "text": "Collect baseline information: Road inventory, Length (km), Surface condition, Estimated cost (INR)."
+      },
+      {
+        "id": "6.2",
+        "text": "Prepare concept note, conduct survey and prepare DPR; obtain approvals from Illustrative Rural Roads Agency; submit application and wait for sanction before work begins."
+      },
+      {
+        "id": "7.1",
+        "text": "Demo convergence is permitted only with these listed schemes for distinct expenditure: None."
+      }
+    ],
+    "rules": [
+      {
+        "id": "work",
+        "label": "Proposed work/activity",
+        "field": "work",
+        "operator": "in",
+        "value": [
+          "Village road repair",
+          "Pedestrian access"
+        ],
+        "clause": "2.1",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "location",
+        "label": "Project location",
+        "field": "location",
+        "operator": "in",
+        "value": [
+          "Rural Village Panchayat"
+        ],
+        "clause": "2.2",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "beneficiary",
+        "label": "Beneficiary / asset owner",
+        "field": "beneficiary",
+        "operator": "in",
+        "value": [
+          "Government / Panchayat"
+        ],
+        "clause": "2.3",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "components",
+        "label": "Does the proposal include any prohibited expenditure?",
+        "field": "components",
+        "operator": "none_of",
+        "value": [
+          "Private driveway",
+          "Land purchase"
+        ],
+        "clause": "3.2",
+        "category": "Compliance",
+        "kind": "multi",
+        "evidence": null
+      },
+      {
+        "id": "funding",
+        "label": "Requested amount from this scheme (INR)",
+        "field": "requested_funding",
+        "operator": "lte",
+        "value": 2000000,
+        "clause": "4.1",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "contribution",
+        "label": "Other verified project contribution (INR)",
+        "field": "other_contribution",
+        "operator": "nonnegative",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "cost",
+        "label": "Eligible project cost (INR)",
+        "field": "eligible_cost",
+        "operator": "positive",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "approval",
+        "label": "Technical approval obtained?",
+        "field": "technical_approval",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.1",
+        "category": "Approvals",
+        "kind": "boolean",
+        "evidence": "Technical approval letter"
+      },
+      {
+        "id": "doc1",
+        "label": "Available: Road condition survey",
+        "field": "document_1",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.1",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Road condition survey"
+      },
+      {
+        "id": "doc2",
+        "label": "Available: Cost estimate",
+        "field": "document_2",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.2",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Cost estimate"
+      }
+    ],
+    "pathway": [
+      {
+        "stage": "Concept",
+        "action": "Define objective, site and eligible work.",
+        "document": "Concept note",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Survey",
+        "action": "Collect baseline information and verify existing assets.",
+        "document": "Baseline survey",
+        "format": "Spreadsheet / PDF",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.1"
+      },
+      {
+        "stage": "DPR",
+        "action": "Prepare technical design, schedule, and cost estimate.",
+        "document": "Detailed Project Report",
+        "format": "PDF + cost spreadsheet",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Approvals",
+        "action": "Obtain formal technical approval and evidence.",
+        "document": "Approval letter",
+        "format": "PDF",
+        "authority": "Illustrative Rural Roads Agency",
+        "clause": "5.1"
+      },
+      {
+        "stage": "Application",
+        "action": "Submit required documents using the prescribed application route.",
+        "document": "Application + Road condition survey, Cost estimate",
+        "format": "PDF",
+        "authority": "Illustrative Rural Roads Agency",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Funding",
+        "action": "Confirm sanction and distinct funding allocations before work.",
+        "document": "Funding sanction",
+        "format": "PDF",
+        "authority": "Illustrative Rural Roads Agency",
+        "clause": "4.2"
+      },
+      {
+        "stage": "Implementation",
+        "action": "Execute only approved activities and retain records.",
+        "document": "Work completion report",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "3.1"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-06",
+    "name": "Community Waste Management Support",
+    "government_level": "Special-purpose fund",
+    "agency": "Illustrative Sanitation Fund",
+    "summary": "Village waste segregation, collection and community composting infrastructure",
+    "tags": [
+      "waste",
+      "garbage",
+      "compost",
+      "sanitation",
+      "recycling",
+      "segregation",
+      "குப்பை"
+    ],
+    "work_types": [
+      "Waste segregation centre",
+      "Community composting",
+      "Collection equipment"
+    ],
+    "prohibited": [
+      "Private commercial waste plant",
+      "Land purchase"
+    ],
+    "beneficiaries": [
+      "Government / Panchayat",
+      "Community organisation"
+    ],
+    "locations": [
+      "Rural Village Panchayat"
+    ],
+    "ceiling": 600000,
+    "share_percent": 65,
+    "timeline": "3–6 months (sample)",
+    "convergence": [],
+    "documents": [
+      "Waste generation survey",
+      "Site plan",
+      "Cost estimate"
+    ],
+    "survey": [
+      "Daily waste volume",
+      "Collection coverage",
+      "Existing facilities",
+      "Estimated cost (INR)"
+    ],
+    "portal": "Demo only — no live application portal",
+    "guideline_title": "Illustrative DEMO-06 Guidelines",
+    "source_url": "",
+    "source_type": "demo",
+    "effective_date": "2026-01-01",
+    "clauses": [
+      {
+        "id": "2.1",
+        "text": "Eligible work: Waste segregation centre, Community composting, Collection equipment."
+      },
+      {
+        "id": "2.2",
+        "text": "Demo projects must be in a rural Village Panchayat."
+      },
+      {
+        "id": "2.3",
+        "text": "Eligible beneficiaries / asset owners: Government / Panchayat, Community organisation."
+      },
+      {
+        "id": "3.1",
+        "text": "Permissible components are limited to: Waste segregation centre, Community composting, Collection equipment."
+      },
+      {
+        "id": "3.2",
+        "text": "Prohibited expenditure: Private commercial waste plant, Land purchase."
+      },
+      {
+        "id": "4.1",
+        "text": "Maximum scheme contribution per project: INR 600,000."
+      },
+      {
+        "id": "4.2",
+        "text": "Scheme contribution must not exceed 65% of eligible project cost; other sources must cover the remaining cost without duplicate claims."
+      },
+      {
+        "id": "5.1",
+        "text": "A technical approval letter is required before application."
+      },
+      {
+        "id": "5.2.1",
+        "text": "Submit Waste generation survey with the application."
+      },
+      {
+        "id": "5.2.2",
+        "text": "Submit Site plan with the application."
+      },
+      {
+        "id": "5.2.3",
+        "text": "Submit Cost estimate with the application."
+      },
+      {
+        "id": "6.1",
+        "text": "Collect baseline information: Daily waste volume, Collection coverage, Existing facilities, Estimated cost (INR)."
+      },
+      {
+        "id": "6.2",
+        "text": "Prepare concept note, conduct survey and prepare DPR; obtain approvals from Illustrative Sanitation Fund; submit application and wait for sanction before work begins."
+      },
+      {
+        "id": "7.1",
+        "text": "Demo convergence is permitted only with these listed schemes for distinct expenditure: None."
+      }
+    ],
+    "rules": [
+      {
+        "id": "work",
+        "label": "Proposed work/activity",
+        "field": "work",
+        "operator": "in",
+        "value": [
+          "Waste segregation centre",
+          "Community composting",
+          "Collection equipment"
+        ],
+        "clause": "2.1",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "location",
+        "label": "Project location",
+        "field": "location",
+        "operator": "in",
+        "value": [
+          "Rural Village Panchayat"
+        ],
+        "clause": "2.2",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "beneficiary",
+        "label": "Beneficiary / asset owner",
+        "field": "beneficiary",
+        "operator": "in",
+        "value": [
+          "Government / Panchayat",
+          "Community organisation"
+        ],
+        "clause": "2.3",
+        "category": "Eligibility",
+        "kind": "select",
+        "evidence": null
+      },
+      {
+        "id": "components",
+        "label": "Does the proposal include any prohibited expenditure?",
+        "field": "components",
+        "operator": "none_of",
+        "value": [
+          "Private commercial waste plant",
+          "Land purchase"
+        ],
+        "clause": "3.2",
+        "category": "Compliance",
+        "kind": "multi",
+        "evidence": null
+      },
+      {
+        "id": "funding",
+        "label": "Requested amount from this scheme (INR)",
+        "field": "requested_funding",
+        "operator": "lte",
+        "value": 600000,
+        "clause": "4.1",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "contribution",
+        "label": "Other verified project contribution (INR)",
+        "field": "other_contribution",
+        "operator": "nonnegative",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "cost",
+        "label": "Eligible project cost (INR)",
+        "field": "eligible_cost",
+        "operator": "positive",
+        "value": 0,
+        "clause": "4.2",
+        "category": "Financial",
+        "kind": "number",
+        "evidence": null
+      },
+      {
+        "id": "approval",
+        "label": "Technical approval obtained?",
+        "field": "technical_approval",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.1",
+        "category": "Approvals",
+        "kind": "boolean",
+        "evidence": "Technical approval letter"
+      },
+      {
+        "id": "doc1",
+        "label": "Available: Waste generation survey",
+        "field": "document_1",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.1",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Waste generation survey"
+      },
+      {
+        "id": "doc2",
+        "label": "Available: Site plan",
+        "field": "document_2",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.2",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Site plan"
+      },
+      {
+        "id": "doc3",
+        "label": "Available: Cost estimate",
+        "field": "document_3",
+        "operator": "eq",
+        "value": true,
+        "clause": "5.2.3",
+        "category": "Documents",
+        "kind": "boolean",
+        "evidence": "Cost estimate"
+      }
+    ],
+    "pathway": [
+      {
+        "stage": "Concept",
+        "action": "Define objective, site and eligible work.",
+        "document": "Concept note",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Survey",
+        "action": "Collect baseline information and verify existing assets.",
+        "document": "Baseline survey",
+        "format": "Spreadsheet / PDF",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.1"
+      },
+      {
+        "stage": "DPR",
+        "action": "Prepare technical design, schedule, and cost estimate.",
+        "document": "Detailed Project Report",
+        "format": "PDF + cost spreadsheet",
+        "authority": "Block technical team (illustrative)",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Approvals",
+        "action": "Obtain formal technical approval and evidence.",
+        "document": "Approval letter",
+        "format": "PDF",
+        "authority": "Illustrative Sanitation Fund",
+        "clause": "5.1"
+      },
+      {
+        "stage": "Application",
+        "action": "Submit required documents using the prescribed application route.",
+        "document": "Application + Waste generation survey, Site plan, Cost estimate",
+        "format": "PDF",
+        "authority": "Illustrative Sanitation Fund",
+        "clause": "6.2"
+      },
+      {
+        "stage": "Funding",
+        "action": "Confirm sanction and distinct funding allocations before work.",
+        "document": "Funding sanction",
+        "format": "PDF",
+        "authority": "Illustrative Sanitation Fund",
+        "clause": "4.2"
+      },
+      {
+        "stage": "Implementation",
+        "action": "Execute only approved activities and retain records.",
+        "document": "Work completion report",
+        "format": "PDF",
+        "authority": "Village Panchayat",
+        "clause": "3.1"
+      }
+    ]
+  }
+]
